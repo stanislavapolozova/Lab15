@@ -1,0 +1,32 @@
+.head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 20px 40px;
+    background-color: grey;
+}
+
+.head__nav-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.head__nav-link {
+    list-style: none;
+    text-align: center;
+}
+
+.head__nav-link-item {
+    padding: 8px 12px;
+    color: whitesmoke;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.head__nav-link-item:hover {
+    color: rgb(212, 211, 211);
+}

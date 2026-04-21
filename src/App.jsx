@@ -1,0 +1,19 @@
+import {BrowserRouter as Router} from 'react-router-dom';
+import Header from './components/Head/Head';
+import Main from './components/Main/Main'
+import Footer from './components/Footer/Footer'
+import './App.css';
+
+function App() {
+  return (
+    <Router>
+      <div className='app'>
+        <Header />
+        <Main />
+        <Footer />
+      </div>
+    </Router>
+  )
+}
+
+export default App;

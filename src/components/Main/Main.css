@@ -1,0 +1,21 @@
+.main {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr; 
+    gap: 0;
+    flex: 1;
+    min-height: 500px;
+}
+
+.main__section {
+    border-right: 2px solid #ccc;
+    padding: 20px;
+}
+
+.main__article {
+    padding: 20px;
+    border-right: 2px solid #ccc;
+}
+
+.main__aside {
+    padding: 20px;
+}
