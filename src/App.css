@@ -10,9 +10,4 @@ body {
     display: flex;
     flex-direction: column;
     height: 100dvh;
-    background-color: floralwhite;
-}
-
-.main {
-    flex: 1;
-}
+    background-color: floralwhite;}
