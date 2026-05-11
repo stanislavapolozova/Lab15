@@ -13,10 +13,12 @@ const MainArticle = ({ type }) => {
            {type === CONTENT_TYPE.ABOUT &&(
                 <div>
                     <h1>Южный федеральный университет</h1>
+                    <p>Лучший университет!</p>
                 </div>
            )}
            {type === CONTENT_TYPE.CONTACTS &&(
                 <div>
+                    <h1>Контакты</h1>
                     <p>
                         Номер телефона: +7(988)589-61-13
                     </p>
